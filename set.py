@@ -37,7 +37,10 @@ print(myset)={2, 3, 4, 5, 6, 7, 8, 9, 10}
 myset.discard(4)
 print(myset)={1, 2, 3, 5, 6, 7, 8, 9, 10}
 
-
+myset={1,2,3,4,5,6,7,8,9,10}
+x=myset.pop()
+print(x)
+print(myset)
 
 
 
