@@ -20,7 +20,15 @@ LIST=['CUT','paste','delete']
 myset.update(LIST)
 print(myset)
 
-    
+
+ADDITION OF TWO SETS
+saurabh = {"apple", "banana", "cherry"}
+tropical = {"pineapple", "mango", "papaya"}
+
+saurabh.update(tropical)
+
+print(saurabh)
+
 
 
 
