@@ -16,6 +16,21 @@
 # os.remove("saurabh.py")
 
 
+1-50 FOLDER
+import os 
+for i in range(1,51):
+    os.mkdir(str(i))
+
+5 names 
+import os
+names = []
+for i in range(1,6):
+    names.append(input("Enter your name:"))
+print(names)
+for i in names:
+    os.mkdir(i)
+
+
 
 
 
