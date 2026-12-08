@@ -41,7 +41,76 @@ for i in names:
     os.rmdir(i)
 os.system('cls')
 
+# i=90
+# while i<101:
+#     print(i)
+#     if i==95:
+#         break
+#     i+=1
+    
+# i=9
+# while i <15:
+#     i+=1
+#     if i==11:
+#         continue
+#     print(i)
 
+# i=0
+# while i<14:
+#     i+=4
+#     print(i)
+# else:
+#     print("ohhh! i is no longer less than 14")
+
+
+# i=12
+# while i<28 :
+#     i+=4
+#     if i==24:
+#         continue
+#     print(i)
+# else:
+#     print("ohh! i is no longer smaller than 12")
+
+
+# import os 
+# os.system("cls")
+
+
+# i=0
+# while i<6:
+#     i+=1
+#     if i==3:
+#         continue
+#     print(i)
+
+
+# x=0
+# while x<9:
+#      print(x)
+#      x=x+1
+
+#for x in range(2,20,2):
+    # print(x)
+# for x in range(2,20,2):
+    # if x==14:
+        # break
+   # print(x)
+
+# for x in range(2,20,2):
+#     print(x)
+# else:
+#     # print("finally finished")
+
+# for x in range(2,20):
+    # print(x)
+
+# fruits=("apples","kiwi","lemon")
+# colours=("red","green","yellow")
+
+# for x in fruits:
+#     for y in colours:
+#         print(x,y)
 
 
 
