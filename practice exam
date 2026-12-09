@@ -113,6 +113,81 @@ os.system('cls')
 #         print(x,y)
 
 
+import datetime
+curDate=datetime.datetime.now()
+endDate= datetime.datetime(2026,12,31)
+
+dayDif = endDate.day - curDate.day
+monthDif = endDate.month - curDate.month
+yearDif = endDate.year - curDate.year
+
+print(yearDif, monthDif, dayDif)
+
+import datetime
+curDate = datetime.datetime(2026,12,31)
+
+day = curDate.day
+month = curDate.month
+year = curDate.year
+
+if month >= 12 and day >= 31:
+    year = year + 1
+    day = (day + 1) % 31
+    month = (month + 1) % 12
+else:
+    day = (day + 1)
+
+print(year,month,day)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
