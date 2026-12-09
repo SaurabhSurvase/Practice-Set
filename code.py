@@ -105,3 +105,133 @@ Y += s
 print(Y)
 
 
+# import datetime
+# x=datetime.datetime.now()
+# # print(x)
+
+# print(x.year)
+# print(x.month)
+# print(x.day)
+# print((x.year),(x.strftime("%A")))
+# s=datetime.datetime(2026,10,11)
+# print(s.strftime('%A'))
+
+# A=datetime.datetime(2018,6,1)
+# print(A.strftime("%A"))
+
+# x= datetime.datetime(2026,12,10)
+
+# print(x)
+
+# x=datetime.datetime(1999,10,11)
+# print(x.strftime("%V"))
+
+# x=datetime.datetime.now()
+# print(x.strftime("%Y"))
+
+
+
+import datetime
+x=datetime.datetime.now()
+print(x)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
