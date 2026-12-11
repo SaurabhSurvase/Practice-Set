@@ -140,6 +140,25 @@ else:
 print(year,month,day)
 
 
+import datetime
+currentdate= datetime.datetime(2026,8,31)
+print(currentdate)
+
+Day=currentdate.day
+month=currentdate.month
+year=currentdate.year
+if month >= 12 and  Day>=31:
+    Day=(Day+1) % 31
+    month=(month+1) % 12
+    year=(year+1)
+else:
+    if Day>=31:
+        Day=(Day+1) % 31
+        month=(month+1) % 12
+    else:
+        Day=(Day+1)    
+
+print(year,month,Day)
 
 
 
