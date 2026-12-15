@@ -64,7 +64,21 @@ print(day,month,year)
 
 
 
+import datetime
+# currentdate=datetime.datetime.now()
+# day=int(input("Enter date her:"))
+# month=int(input('Enter your month here:'))
+# Year=int(input("enter your year here:"))
+# pastdate=print(Year,month,day)
 
+curdate=datetime.datetime.now()
+day=datetime.datetime(int(input("enter your year:")))
+month=datetime.date(int(input("enter your month here:")))
+year=datetime.datetime(int(input("enter your day here:")))
+
+
+daydef=enddate-curdate
+print(daydef)
 
 
 
