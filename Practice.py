@@ -81,6 +81,21 @@ daydef=enddate-curdate
 print(daydef)
 
 
+def saurabh(age):
+    if age >=25:
+       print("Your age is greater than 25 and your present ahe is  ",age)
+    else:
+       print("Your age is less than 25 and your present age is ",age)   
+saurabh(25)
+saurabh(18)
+saurabh(16)
+saurabh(18)
+
+def cel_to_ferheneit(celcius):
+    return(celcius*9/5 +32)
+
+print(cel_to_ferheneit(37))
+print(cel_to_ferheneit(40))
 
 
 
