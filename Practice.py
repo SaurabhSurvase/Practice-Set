@@ -98,6 +98,20 @@ print(cel_to_ferheneit(37))
 print(cel_to_ferheneit(40))
 
 
+def cel_to_ferheneit(celcius):
+    return(celcius*9/5 +32)
+
+print(cel_to_ferheneit(37))
+print(cel_to_ferheneit(40))
+
+"Python arguments"
+def function(name="sagar",age=25):
+    print("Your name is ",name,"and age is a", age)
+
+function(27)
+function("AMIT")
+function()
+function(24)
 
 
 
