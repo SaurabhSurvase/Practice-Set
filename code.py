@@ -135,7 +135,31 @@ import datetime
 x=datetime.datetime.now()
 print(x)
 
+import datetime
+y = int(input("Enter year: ")) 
+m = int(input("Enter month: "))
+d =int(input("Enter day: "))
 
+dt = datetime.datetime(y,m,d)
+print("Attendence date:")
+print(dt.strftime("%d"),dt.strftime("%b"), dt.strftime("%Y"))
+
+import datetime
+y = int(input("Enter exam year: ")) 
+m = int(input("Enter exam month: "))
+d =int(input("Enter exam day: "))
+dt = datetime.datetime(y,m,d)
+cd = datetime.datetime.now()
+dif = dt-cd
+print(dif)
+
+import datetime
+y = int(input("Enter exam year: ")) 
+m = int(input("Enter exam month: "))
+d =int(input("Enter exam day: "))
+dt = datetime.datetime(y,m,d)
+dif = dt + datetime.timedelta(days=5)
+print(dif)
 
 
 
